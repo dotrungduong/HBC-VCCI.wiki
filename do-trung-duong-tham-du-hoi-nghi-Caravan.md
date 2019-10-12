@@ -1,0 +1,3 @@
+Hành trình Caravan Thư Viện 2030 năm 2019 vừa qua đã để lại cho tôi nhiều kỷ niệm. Sự kiện được tổ chức bởi Câu lạc bộ Doanh nhân 2030 trực thuộc Thời báo Kinh tế Sài Gòn và điểm nổi bật mà bất kỳ ai cũng chú ý là giá trị trao tặng hơn 2 tỷ đồng cùng hàng ngàn phần quà giá trị tại xã Ma Nới, huyện Ninh Sơn, tỉnh Ninh Thuận. Hơn hết các báo chí tập trung nhà tài trợ Ông Đỗ Trùng Dương nhà đầu tư Kim Cương - Phó chủ tịch thường trực Hội đồng Doanh nghiệp và Nhà đầu tư tại thành phố Hồ Chí Minh. Không những giỏi giang trên thương trường mà còn có tấm lòng nhân hậu.
+
+Còn nhiều điều hấp dẫn về ông ấy, xem thêm: https://vi-vn.facebook.com/dotrungduonghbcvcci
